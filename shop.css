@@ -1,0 +1,52 @@
+/* Hero Section */
+.hero {
+    height: 400px;
+    /* display: flex; */
+    /* justify-content: center; */
+    /* align-items: center; */
+    background-image: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)), url("./msi-banner.jpg");
+    background-size: cover;
+    background-position: center;
+}
+
+.hero-content {
+    /* text-align: center; */
+    /* color: white; */
+}
+
+/* Product Grid */
+.product-card {
+    transition: all 0.3s;
+    position: relative;
+}
+.product-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+.heart-icon {
+    color: red;
+    cursor: pointer;
+    position: absolute;
+    top: 10px;
+    right: 10px;
+    font-size: 24px;
+}
+
+/* Media query */
+@media (max-width: 992px) {
+    .newsletter {
+        border-top: 1px solid #6c757d;
+        padding-top: 8px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        height: 300px;
+    }
+    .newsletter {
+        border-top: 1px solid #e40909;
+        /* padding-top: 8px; */
+    }
+}
